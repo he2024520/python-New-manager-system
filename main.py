@@ -12,5 +12,4 @@ manager.add_student(S2)
 manager.add_student(S3)
 manager.show_students()
 
-manager.averge_score()
-manager.sort_students()
+manager.change_score()

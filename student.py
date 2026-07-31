@@ -14,8 +14,9 @@ class Student:
     def show_info(self):
         return(f"{self.name}  年龄：{self.age} 数学：{self.math} 科学：{self.science}总分：{self.total_score()}")
 
-    def change_score(self,new_math,new_science):
+    def change_math(self,new_math):
         self.math = new_math
+    def change_science(self,new_science):
         self.science = new_science
 
 
