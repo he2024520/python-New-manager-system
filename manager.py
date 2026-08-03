@@ -69,7 +69,7 @@ class StudentManager:
             print("没有查询到")
 
 
-    def averge_score(self):
+    def average_score(self):
 
         if len(self.students) == 0:
             print("暂无学生")

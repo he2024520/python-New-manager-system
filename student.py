@@ -12,7 +12,7 @@ class Student:
         return self.math + self.science
     
     def show_info(self):
-        return(f"{self.name}  年龄：{self.age} 数学：{self.math} 科学：{self.science}总分：{self.total_score()}")
+        return f"{self.name}  年龄：{self.age} 数学：{self.math} 科学：{self.science}总分：{self.total_score()}"
 
     def change_math(self,new_math):
         self.math = new_math
